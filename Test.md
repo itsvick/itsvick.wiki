@@ -310,8 +310,8 @@
 **Response:**  
 ```js
 {
- courseId: "do_123422121",
- courseName: "Trigonometry"
+ "courseId": "do_123422121",
+ "courseName": "Trigonometry"
 }
 ```
 
@@ -692,8 +692,8 @@
 **Response:**  
 ```js
 {
- courseId: "do_123422121",
- courseName: "Trigonometry"
+ "courseId": "do_123422121",
+ "courseName": "Trigonometry"
 }
 ```
 
