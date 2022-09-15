@@ -1,4 +1,4 @@
-## 1. GET /subjects/:frameworkId?categories=subject  
+## 1. GET /framework/:frameworkId?categories=subject  
 **Description**: Returns a list of subjects associated with the BMG  
 **Existing API**: `/framework/v1/read/:frameworkId?categories=subject`  
 **Request:** `/subjects/mh_k-12_1?categories=subject`   
